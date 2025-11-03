@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# cdk synth output
+cdk.out/
+
+# compiled TypeScript (this project runs via ts-node / esbuild; nothing is emitted)
+dist/
+*.tsbuildinfo
+
+# test artifacts
+coverage/
+
+# env
+.env
+.env.local
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
