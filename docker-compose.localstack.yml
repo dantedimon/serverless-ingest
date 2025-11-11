@@ -1,0 +1,14 @@
+services:
+  localstack:
+    image: localstack/localstack:3
+    ports:
+      - '4566:4566'
+    environment:
+      - SERVICES=s3,sqs,sns,dynamodb,lambda,apigateway,cloudformation,iam,sts
+      - DEBUG=0
+    volumes:
+      - '/var/run/docker.sock:/var/run/docker.sock'
+
+# Deploy the stack against LocalStack with cdklocal (see README):
+#   npm i -g aws-cdk-local
+#   cdklocal bootstrap && cdklocal deploy
